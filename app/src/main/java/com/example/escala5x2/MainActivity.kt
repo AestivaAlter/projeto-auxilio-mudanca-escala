@@ -39,6 +39,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.escala5x2.ui.theme.Escala5x2Theme
 import kotlinx.coroutines.launch
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
@@ -47,7 +48,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            MaterialTheme {
+            Escala5x2Theme {
                 Surface(
                     modifier = Modifier.fillMaxSize(),
                     color = Color(0xFFF8F9FA)
@@ -131,7 +132,7 @@ fun TelaPrincipalEscala() {
                     )
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = Color(0xFFEDE7F6),
+                    containerColor = Color(0xFFDCE6F1),
                     titleContentColor = Color(0xFF1D1B20)
                 ),
                 actions = {
@@ -224,7 +225,7 @@ fun TelaPrincipalEscala() {
                     },
                     modifier = Modifier.height(54.dp),
                     shape = RoundedCornerShape(10.dp),
-                    colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF5E4B8B))
+                    colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF1B3A5C))
                 ) {
                     Icon(Icons.Default.Add, contentDescription = "Adicionar")
                 }
@@ -575,7 +576,7 @@ fun TelaPrincipalEscala() {
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .background(Color(0xFFEDE7F6))
+                            .background(Color(0xFFDCE6F1))
                             .padding(6.dp)
                     ) {
                         Text("Nome", modifier = Modifier.weight(1.4f), fontWeight = FontWeight.Bold, fontSize = 12.sp)
@@ -844,7 +845,7 @@ fun RodapeAtivosFixo(
         modifier = Modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(8.dp))
-            .background(Color(0xFFEDE7F6))
+            .background(Color(0xFFDCE6F1))
             .padding(vertical = 6.dp, horizontal = 4.dp)
     ) {
         Text(
